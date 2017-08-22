@@ -24,6 +24,6 @@ Finally, to use regex in place of a static value wrap your regex in `//`. For ex
 url == /\/ws\/.*/
 ```
 
-List of Filter Fields
+[[List of Filter Fields|Filter Fields]]
 
-Example Filters
+[[Example Filters|Example Filters]]
