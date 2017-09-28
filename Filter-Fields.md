@@ -1,6 +1,14 @@
 ##### Filter Fields
 A number of fields are available to use from the requests within your filters. These are listed below.
 
+Request - The request body.
+
+RequestHeaders - The request line and associated headers.
+
+Response - The response body.
+
+ResponseHeaders - The status line and associated headers
+
 Number - Item table number, note this may change as old requests are deleted.
 
 Tool - Tool name [Target,Proxy,Spider,Scanner,Intruder,Repeater,Sequencer]
